@@ -1,8 +1,8 @@
 [
     {
         "filename": "default.svg",
-        "hotspot_x": 4,
-        "hotspot_y": 4,
+        "hotspot_x": 5,
+        "hotspot_y": 5,
         "nominal_size": 24
     }
 ]
