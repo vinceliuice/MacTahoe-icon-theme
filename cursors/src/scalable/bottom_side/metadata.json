@@ -1,8 +1,8 @@
 [
     {
         "filename": "bottom_side.svg",
-        "hotspot_x": 16.5,
-        "hotspot_y": 27.5,
+        "hotspot_x": 12,
+        "hotspot_y": 22,
         "nominal_size": 24
     }
 ]
